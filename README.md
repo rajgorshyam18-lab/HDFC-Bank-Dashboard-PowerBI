@@ -176,7 +176,6 @@ HDFC-Bank-Dashboard/
 │
 ├── 📄 HDFC_Bank_Dashboard.pbix      → Power BI report (3 pages)
 ├── 📂 data/                         → Source data files
-├── 📂 assets/                       → Icons and logo
 ├── 📂 screenshots/                  → Page 1 to Page 3 images
 └── 📄 README.md                     → Project documentation
 ```
